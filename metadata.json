@@ -1,0 +1,10 @@
+
+{
+  "name": "GenieApp - Voice-First App Builder",
+  "description": "An intelligent, voice-and-text controlled application builder that allows you to create functional UI components, graphics, and layouts in real-time using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
